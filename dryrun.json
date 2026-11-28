@@ -1,0 +1,73 @@
+{
+  "hydrides": {
+    "dataset": "hydrides",
+    "n": 19,
+    "source": "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_hydrides.csv",
+    "columns": [
+      "lambda",
+      "omega_log",
+      "mu_star"
+    ],
+    "target": "T_Eliash",
+    "provenance": {
+      "dataset": "eliashberg_hydrides",
+      "path": "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_hydrides.csv",
+      "target_column": "T_Eliash"
+    },
+    "origins": null,
+    "benchmark": {
+      "benchmark": "allen_dynes",
+      "formula": "Tc = (wlog/1.2) exp[-1.04(1+lam)/(lam - mu*(1+0.62lam))]",
+      "reference": "PRB 12, 905 (1975)",
+      "n": 19,
+      "benchmark_rmse": 204.2960843473649,
+      "benchmark_mape": 0.9404055118136394
+    },
+    "dry_run": true
+  },
+  "hydrides_all": {
+    "dataset": "hydrides_all",
+    "n": 3046,
+    "source": "eliashberg union of 5 files",
+    "columns": [
+      "lambda",
+      "omega_log",
+      "mu_star"
+    ],
+    "target": "T_Eliash",
+    "provenance": {
+      "dataset": "eliashberg_all",
+      "frames": [
+        "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_hydrides.csv",
+        "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_literature.csv",
+        "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_calculated.csv",
+        "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_artificial.csv",
+        "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_AD29.csv"
+      ]
+    },
+    "origins": [
+      "data_hydrides.csv",
+      "data_literature.csv",
+      "data_calculated.csv",
+      "data_artificial.csv",
+      "data_AD29.csv"
+    ],
+    "benchmark": {
+      "benchmark": "allen_dynes",
+      "formula": "Tc = (wlog/1.2) exp[-1.04(1+lam)/(lam - mu*(1+0.62lam))]",
+      "reference": "PRB 12, 905 (1975)",
+      "n": 3046,
+      "benchmark_rmse": 204.3818720750298,
+      "benchmark_mape": 0.9332308287256065
+    },
+    "dry_run": true
+  },
+  "ligo": {
+    "dataset": "ligo",
+    "error": "LOAD_FAILED: ValueError: no usable events; first event keys=['event_date', 'gps_time', 'false_alarm_rate', 'significance_sigma', 'detectors', 'source_parameters', 'strain_data']; skipped=3"
+  },
+  "muon_g2": {
+    "dataset": "muon_g2",
+    "error": "LOAD_FAILED: ValueError: no usable rows; first keys=['anomalous_magnetic_moment', 'statistical_uncertainty', 'systematic_uncertainty', 'total_uncertainty', 'precision_ppm', 'description']; skipped=6"
+  }
+}

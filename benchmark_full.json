@@ -1,0 +1,403 @@
+{
+  "timestamp": "2026-10-31T03:22:55",
+  "python": "3.13.15",
+  "noise_frac": 0.02,
+  "methods": [
+    "single_shot",
+    "random_growth",
+    "closed_loop_boed"
+  ],
+  "n_laws": 11,
+  "wall_time_s": 148.76540112495422,
+  "summary": {
+    "single_shot": {
+      "n_total": 11,
+      "n_converged": 8,
+      "convergence_rate": 0.7272727272727273,
+      "median_time_s": 7.455978631973267,
+      "median_iterations": 0.0,
+      "median_points": 15.0
+    },
+    "random_growth": {
+      "n_total": 11,
+      "n_converged": 9,
+      "convergence_rate": 0.8181818181818182,
+      "median_time_s": 2.953171491622925,
+      "median_iterations": 0,
+      "median_points": 5
+    },
+    "closed_loop_boed": {
+      "n_total": 11,
+      "n_converged": 6,
+      "convergence_rate": 0.5454545454545454,
+      "median_time_s": 0.9982540607452393,
+      "median_iterations": 0.0,
+      "median_points": 5.0
+    }
+  },
+  "results": [
+    {
+      "law_name": "stefan_boltzmann_T4",
+      "method": "single_shot",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 15,
+      "time_s": 4.965980529785156,
+      "final_expr": "0.964289578964724*T**4",
+      "novelty_class": "SCALED_KNOWN",
+      "error": null
+    },
+    {
+      "law_name": "stefan_boltzmann_T4",
+      "method": "random_growth",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 2.5499989986419678,
+      "final_expr": "0.856715020017732*T**4",
+      "novelty_class": "SCALED_KNOWN",
+      "error": null
+    },
+    {
+      "law_name": "stefan_boltzmann_T4",
+      "method": "closed_loop_boed",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 2.191830635070801,
+      "final_expr": "0.856715020017732*T**4",
+      "novelty_class": null,
+      "error": null
+    },
+    {
+      "law_name": "kepler_third",
+      "method": "single_shot",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 15,
+      "time_s": 8.698801755905151,
+      "final_expr": "a**(3/2)",
+      "novelty_class": "NOVEL",
+      "error": null
+    },
+    {
+      "law_name": "kepler_third",
+      "method": "random_growth",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 3.3140885829925537,
+      "final_expr": "a**(3/2)",
+      "novelty_class": "NOVEL",
+      "error": null
+    },
+    {
+      "law_name": "kepler_third",
+      "method": "closed_loop_boed",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 0.9982540607452393,
+      "final_expr": "0.956578404397502*a**(3/2)",
+      "novelty_class": null,
+      "error": null
+    },
+    {
+      "law_name": "inverse_square",
+      "method": "single_shot",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 15,
+      "time_s": 5.188302040100098,
+      "final_expr": "r**(-2)",
+      "novelty_class": "KNOWN",
+      "error": null
+    },
+    {
+      "law_name": "inverse_square",
+      "method": "random_growth",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 3.0768520832061768,
+      "final_expr": "r**(-2)",
+      "novelty_class": "KNOWN",
+      "error": null
+    },
+    {
+      "law_name": "inverse_square",
+      "method": "closed_loop_boed",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 5.400035619735718,
+      "final_expr": "0.970781330613918/r**2",
+      "novelty_class": null,
+      "error": null
+    },
+    {
+      "law_name": "ohm",
+      "method": "single_shot",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 15,
+      "time_s": 7.455978631973267,
+      "final_expr": "I*R",
+      "novelty_class": "KNOWN",
+      "error": null
+    },
+    {
+      "law_name": "ohm",
+      "method": "random_growth",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 2.953171491622925,
+      "final_expr": "I*R",
+      "novelty_class": "KNOWN",
+      "error": null
+    },
+    {
+      "law_name": "ohm",
+      "method": "closed_loop_boed",
+      "converged": false,
+      "iterations": 0,
+      "points_used": 0,
+      "time_s": 0.0,
+      "final_expr": null,
+      "novelty_class": null,
+      "error": "BOED requires single-variable data"
+    },
+    {
+      "law_name": "newton_2",
+      "method": "single_shot",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 15,
+      "time_s": 7.48785400390625,
+      "final_expr": "a*m",
+      "novelty_class": "KNOWN",
+      "error": null
+    },
+    {
+      "law_name": "newton_2",
+      "method": "random_growth",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 2.664355754852295,
+      "final_expr": "0.977739652531668*a*m",
+      "novelty_class": "SCALED_KNOWN",
+      "error": null
+    },
+    {
+      "law_name": "newton_2",
+      "method": "closed_loop_boed",
+      "converged": false,
+      "iterations": 0,
+      "points_used": 0,
+      "time_s": 0.0,
+      "final_expr": null,
+      "novelty_class": null,
+      "error": "BOED requires single-variable data"
+    },
+    {
+      "law_name": "kinetic_energy",
+      "method": "single_shot",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 15,
+      "time_s": 7.607646942138672,
+      "final_expr": "m*v**2",
+      "novelty_class": "KNOWN",
+      "error": null
+    },
+    {
+      "law_name": "kinetic_energy",
+      "method": "random_growth",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 2.7972075939178467,
+      "final_expr": "0.976026398828026*m*v**2",
+      "novelty_class": "SCALED_KNOWN",
+      "error": null
+    },
+    {
+      "law_name": "kinetic_energy",
+      "method": "closed_loop_boed",
+      "converged": false,
+      "iterations": 0,
+      "points_used": 0,
+      "time_s": 0.0,
+      "final_expr": null,
+      "novelty_class": null,
+      "error": "BOED requires single-variable data"
+    },
+    {
+      "law_name": "arrhenius",
+      "method": "single_shot",
+      "converged": false,
+      "iterations": 0,
+      "points_used": 0,
+      "time_s": 7.867813110351562e-05,
+      "final_expr": null,
+      "novelty_class": null,
+      "error": "IndexError: list index out of range"
+    },
+    {
+      "law_name": "arrhenius",
+      "method": "random_growth",
+      "converged": false,
+      "iterations": 0,
+      "points_used": 0,
+      "time_s": 2.2172927856445312e-05,
+      "final_expr": null,
+      "novelty_class": null,
+      "error": "IndexError: list index out of range"
+    },
+    {
+      "law_name": "arrhenius",
+      "method": "closed_loop_boed",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 3.258491277694702,
+      "final_expr": "0",
+      "novelty_class": null,
+      "error": null
+    },
+    {
+      "law_name": "offset_inverse",
+      "method": "single_shot",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 15,
+      "time_s": 5.580617904663086,
+      "final_expr": "1 + 2/x",
+      "novelty_class": "NOVEL",
+      "error": null
+    },
+    {
+      "law_name": "offset_inverse",
+      "method": "random_growth",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 4.076172351837158,
+      "final_expr": "14*exp(40*x/379)/(5*x**(7/9))",
+      "novelty_class": "NOVEL",
+      "error": null
+    },
+    {
+      "law_name": "offset_inverse",
+      "method": "closed_loop_boed",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 9.596072435379028,
+      "final_expr": "1.02391824956338 + 11/(6*x)",
+      "novelty_class": null,
+      "error": null
+    },
+    {
+      "law_name": "gravitational",
+      "method": "single_shot",
+      "converged": false,
+      "iterations": 0,
+      "points_used": 15,
+      "time_s": 15.20310091972351,
+      "final_expr": null,
+      "novelty_class": null,
+      "error": null
+    },
+    {
+      "law_name": "gravitational",
+      "method": "random_growth",
+      "converged": false,
+      "iterations": 1,
+      "points_used": 6,
+      "time_s": 10.280034303665161,
+      "final_expr": null,
+      "novelty_class": null,
+      "error": "KeyError: 'm2'"
+    },
+    {
+      "law_name": "gravitational",
+      "method": "closed_loop_boed",
+      "converged": false,
+      "iterations": 0,
+      "points_used": 0,
+      "time_s": 0.0,
+      "final_expr": null,
+      "novelty_class": null,
+      "error": "BOED requires single-variable data"
+    },
+    {
+      "law_name": "coulomb",
+      "method": "single_shot",
+      "converged": false,
+      "iterations": 0,
+      "points_used": 15,
+      "time_s": 21.381571769714355,
+      "final_expr": null,
+      "novelty_class": null,
+      "error": null
+    },
+    {
+      "law_name": "coulomb",
+      "method": "random_growth",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 8.20522141456604,
+      "final_expr": "1.032109*q1*q2/r**2",
+      "novelty_class": "SCALED_KNOWN",
+      "error": null
+    },
+    {
+      "law_name": "coulomb",
+      "method": "closed_loop_boed",
+      "converged": false,
+      "iterations": 0,
+      "points_used": 0,
+      "time_s": 0.0,
+      "final_expr": null,
+      "novelty_class": null,
+      "error": "BOED requires single-variable data"
+    },
+    {
+      "law_name": "linear",
+      "method": "single_shot",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 15,
+      "time_s": 1.3036987781524658,
+      "final_expr": "2*x",
+      "novelty_class": "NOVEL",
+      "error": null
+    },
+    {
+      "law_name": "linear",
+      "method": "random_growth",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 1.3691632747650146,
+      "final_expr": "2*x",
+      "novelty_class": "NOVEL",
+      "error": null
+    },
+    {
+      "law_name": "linear",
+      "method": "closed_loop_boed",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 1.074603796005249,
+      "final_expr": "2*x",
+      "novelty_class": null,
+      "error": null
+    }
+  ]
+}

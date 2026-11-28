@@ -1,0 +1,113 @@
+{
+  "hydrides": {
+    "dataset": "hydrides",
+    "n": 19,
+    "source": "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_hydrides.csv",
+    "columns": [
+      "lambda",
+      "omega_log",
+      "mu_star"
+    ],
+    "target": "T_Eliash",
+    "provenance": {
+      "dataset": "eliashberg_hydrides",
+      "path": "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_hydrides.csv",
+      "target_column": "T_Eliash"
+    },
+    "origins": null,
+    "benchmark": {
+      "benchmark": "allen_dynes",
+      "formula": "Tc = (wlog/1.2) exp[-1.04(1+lam)/(lam - mu*(1+0.62lam))]",
+      "reference": "PRB 12, 905 (1975)",
+      "n": 19,
+      "benchmark_rmse": 204.2960843473649,
+      "benchmark_mape": 0.9404055118136394,
+      "sr_rmse": 6.872306113899447,
+      "sr_mape": 0.023908796281642466,
+      "sr_beats_benchmark": true,
+      "improvement_factor": 29.727442427829267
+    },
+    "sr_equation": "(0.6325743 - x2) * ((x1 + -331.1154) + ((((x0 * -49.602154) + x1) + 342.34674) * x0))",
+    "sr_loss": 47.228504,
+    "sr_complexity": 17,
+    "residual": {
+      "rms": 6.872306113899447,
+      "sigma": 8.398567023598607,
+      "max_abs_snr": 2.078595254598576,
+      "dw": 2.740934786800655,
+      "flatness": 0.7896587203268925,
+      "kurtosis": -1.2872130049694253,
+      "kurt_threshold": 5.619514869490163,
+      "dw_threshold": 0.8,
+      "systematic": false,
+      "classification": "clean_fit",
+      "n_flagged": 0,
+      "interpretation": "[hydrides] consistent with noise"
+    }
+  },
+  "hydrides_all": {
+    "dataset": "hydrides_all",
+    "n": 3046,
+    "source": "eliashberg union of 5 files",
+    "columns": [
+      "lambda",
+      "omega_log",
+      "mu_star"
+    ],
+    "target": "T_Eliash",
+    "provenance": {
+      "dataset": "eliashberg_all",
+      "frames": [
+        "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_hydrides.csv",
+        "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_literature.csv",
+        "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_calculated.csv",
+        "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_artificial.csv",
+        "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_AD29.csv"
+      ]
+    },
+    "origins": [
+      "data_hydrides.csv",
+      "data_literature.csv",
+      "data_calculated.csv",
+      "data_artificial.csv",
+      "data_AD29.csv"
+    ],
+    "benchmark": {
+      "benchmark": "allen_dynes",
+      "formula": "Tc = (wlog/1.2) exp[-1.04(1+lam)/(lam - mu*(1+0.62lam))]",
+      "reference": "PRB 12, 905 (1975)",
+      "n": 3046,
+      "benchmark_rmse": 204.3818720750298,
+      "benchmark_mape": 0.9332308287256065,
+      "sr_rmse": 26.38138349663227,
+      "sr_mape": 0.10370786021352463,
+      "sr_beats_benchmark": true,
+      "improvement_factor": 7.747200676610469
+    },
+    "sr_equation": "x1 * ((x0 - (x2 / 0.26677936)) * 1.5141213)",
+    "sr_loss": 695.97736,
+    "sr_complexity": 9,
+    "residual": {
+      "rms": 26.38138349663227,
+      "sigma": 19.38662175754288,
+      "max_abs_snr": 10.867366016494111,
+      "dw": 2.118966066264938,
+      "flatness": 0.8467230563621506,
+      "kurtosis": 30.869749739693667,
+      "kurt_threshold": 4.0,
+      "dw_threshold": 1.5,
+      "systematic": true,
+      "classification": "outside_grammar_or_wrong_formula",
+      "n_flagged": 58,
+      "interpretation": "[hydrides_all] SYSTEMATIC: |kurt|=30.87 > 4.00 (heavy tails)"
+    }
+  },
+  "ligo": {
+    "dataset": "ligo",
+    "error": "LOAD_FAILED: ValueError: no usable events; first event keys=['event_date', 'gps_time', 'false_alarm_rate', 'significance_sigma', 'detectors', 'source_parameters', 'strain_data']; skipped=3"
+  },
+  "muon_g2": {
+    "dataset": "muon_g2",
+    "error": "LOAD_FAILED: ValueError: no usable rows; first keys=['anomalous_magnetic_moment', 'statistical_uncertainty', 'systematic_uncertainty', 'total_uncertainty', 'precision_ppm', 'description']; skipped=6"
+  }
+}

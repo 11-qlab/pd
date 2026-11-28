@@ -1,0 +1,4 @@
+method,n_params,protocol,rmse_K
+Allen-Dynes 1975 (fixed),5,n/a,59.377
+SISSO 2021 (applied to real rows, best scale),6,in-sample,11.226
+P3 refit, C free,3,in-sample,5.836

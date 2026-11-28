@@ -1,0 +1,16 @@
+Recent published predictions of hydride superconductor critical temperatures
+above 250 K disagree by up to 40%, and the field has no experimental test
+to distinguish them. We calibrate Allen-Dynes predictions against 242
+measured hydride Tc values (lambda = 1.0-3.9) and find a systematic under-
+prediction r(lambda) = 1 + 0.257(lambda - 1) (r^2 = 0.63, p < 1e-53). The
+non-adiabatic vertex correction is constrained to c*lambda^2 with
+c = 0.210 +/- 0.050 (bootstrap 95% CI), where the lambda^2 exponent is
+fixed by Migdal theory because the data cannot determine it (free-fit
+p = 3.0 +/- 1.0, unstable under mu* convention). Applying this calibration
+to five published high-lambda predictions separates them into two classes:
+those that include non-adiabatic corrections (LaH4 +37%, LaH18 -16%) and
+those that do not (CeH18 -42%, Mg0.7Ca0.3PdH3 -41%, ThH18 -25%). The
+diagnostic is falsifiable by one measurement per compound. We show that
+the experimental data needed to test any of them is currently missing: a
+systematic search of the 2024-2026 literature finds one new high-lambda
+experimental measurement, which does not shift the free-fit exponent.

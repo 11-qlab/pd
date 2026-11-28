@@ -1,0 +1,144 @@
+{
+  "pending": [
+    {
+      "formula": "CaH6",
+      "lambda": 5.81,
+      "Tc_known": 253.0,
+      "doi": "https://doi.org/10.1103/PhysRevB.104.054501",
+      "status": "pending"
+    },
+    {
+      "formula": "CeH18",
+      "lambda": 2.8,
+      "Tc_known": 329.0,
+      "doi": "https://doi.org/10.1021/jacs.2c05834",
+      "status": "pending"
+    },
+    {
+      "formula": "HfH10",
+      "lambda": 2.77,
+      "Tc_known": 234.0,
+      "doi": "https://doi.org/10.1103/PhysRevLett.125.217001",
+      "status": "pending"
+    },
+    {
+      "formula": "KH20",
+      "lambda": 3.73,
+      "Tc_known": 283.0,
+      "doi": "https://doi.org/10.1021/acs.inorgchem.2c02686",
+      "status": "pending"
+    },
+    {
+      "formula": "MgH6",
+      "lambda": 2.69,
+      "Tc_known": 271.0,
+      "doi": "https://doi.org/10.1039/C5RA11459D",
+      "status": "pending"
+    },
+    {
+      "formula": "MgH6",
+      "lambda": 3.29,
+      "Tc_known": 263.0,
+      "doi": "https://doi.org/10.1039/C5RA11459D",
+      "status": "pending"
+    },
+    {
+      "formula": "MgH6",
+      "lambda": 3.025,
+      "Tc_known": 228.0,
+      "doi": "https://doi.org/10.1103/PhysRevMaterials.7.054806",
+      "status": "pending"
+    },
+    {
+      "formula": "NaH6",
+      "lambda": 2.54,
+      "Tc_known": 279.0,
+      "doi": "https://doi.org/10.1103/PhysRevB.104.054501",
+      "status": "pending"
+    },
+    {
+      "formula": "NbH6",
+      "lambda": 2.52,
+      "Tc_known": 96.0,
+      "doi": "https://doi.org/10.1103/PhysRevMaterials.7.054806",
+      "status": "pending"
+    },
+    {
+      "formula": "SH3",
+      "lambda": 2.6,
+      "Tc_known": 214.0,
+      "doi": "https://doi.org/10.1103/PhysRevB.91.224513",
+      "status": "pending"
+    },
+    {
+      "formula": "SH3",
+      "lambda": 2.57,
+      "Tc_known": 250.0,
+      "doi": "https://doi.org/10.1140/epjb/e2016-70020-0",
+      "status": "pending"
+    },
+    {
+      "formula": "SrH10",
+      "lambda": 3.08,
+      "Tc_known": 259.0,
+      "doi": "https://doi.org/10.1103/PhysRevB.96.100502",
+      "status": "pending"
+    },
+    {
+      "formula": "TbH10",
+      "lambda": 3.06,
+      "Tc_known": 270.0,
+      "doi": "https://doi.org/10.1021/acs.jpcc.1c00645",
+      "status": "pending"
+    },
+    {
+      "formula": "TbH10",
+      "lambda": 4.2,
+      "Tc_known": 230.0,
+      "doi": "https://doi.org/10.1021/acs.jpcc.1c00645",
+      "status": "pending"
+    },
+    {
+      "formula": "YH6",
+      "lambda": 2.93,
+      "Tc_known": 264.0,
+      "doi": "https://doi.org/10.1038/srep09948",
+      "status": "pending"
+    },
+    {
+      "formula": "YH9",
+      "lambda": 4.2,
+      "Tc_known": 250.0,
+      "doi": "https://doi.org/10.1103/PhysRevLett.119.107001",
+      "status": "pending"
+    }
+  ],
+  "running": [],
+  "converged": [],
+  "failed": [
+    {
+      "formula": "AcH10",
+      "lambda": 3.46,
+      "Tc_known": 204.0,
+      "doi": "https://doi.org/10.1021/acs.jpclett.8b00615",
+      "status": "failed",
+      "error": "structure not available in Wrona dataset"
+    },
+    {
+      "formula": "BaH12",
+      "lambda": 2.64,
+      "Tc_known": 214.0,
+      "doi": "https://doi.org/10.1016/j.cossms.2020.100808",
+      "status": "failed",
+      "error": "structure not available in Wrona dataset"
+    },
+    {
+      "formula": "LaH10",
+      "lambda": 3.57,
+      "Tc_known": 245.0,
+      "doi": "https://doi.org/10.1103/PhysRevB.98.100102",
+      "status": "failed",
+      "error": "exit 127: bash: .cache/epw_jobs/LaH10_0GPa/run.sh: No such file or directory\n"
+    }
+  ]
+}

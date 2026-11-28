@@ -1,0 +1,44 @@
+{
+  "hydrides_to_all": {
+    "equation": "(((x1 + 101.72259) * (x0 / log((exp(x0) / 26.405636) - -2.8431141))) / exp(x2)) + -79.87927",
+    "complexity": 18,
+    "train_loss": 47.897858,
+    "n_train": 19,
+    "n_test": 2742,
+    "test_rmse": 29.291508821872323,
+    "test_mape": 0.6516358937748847,
+    "benchmark": {
+      "benchmark": "allen_dynes",
+      "formula": "Tc = (wlog/1.2) exp[-1.04(1+lam)/(lam - mu*(1+0.62lam))]",
+      "reference": "PRB 12, 905 (1975)",
+      "n": 2742,
+      "benchmark_rmse": 181.47004599881592,
+      "benchmark_mape": 0.9315356285955251,
+      "sr_rmse": 29.291508821872323,
+      "sr_mape": 0.6516358937748847,
+      "sr_beats_benchmark": true,
+      "improvement_factor": 6.195312337864618
+    }
+  },
+  "all_holdout": {
+    "equation": "(((x0 / 3.843988) - x2) * x1) * 5.921779",
+    "complexity": 9,
+    "train_loss": 431.35483,
+    "n_train": 2209,
+    "n_test": 552,
+    "test_rmse": 24.270125151254415,
+    "test_mape": 0.09958621216917662,
+    "benchmark": {
+      "benchmark": "allen_dynes",
+      "formula": "Tc = (wlog/1.2) exp[-1.04(1+lam)/(lam - mu*(1+0.62lam))]",
+      "reference": "PRB 12, 905 (1975)",
+      "n": 552,
+      "benchmark_rmse": 185.38320226811976,
+      "benchmark_mape": 0.9324115406033527,
+      "sr_rmse": 24.270125151254415,
+      "sr_mape": 0.09958621216917662,
+      "sr_beats_benchmark": true,
+      "improvement_factor": 7.638329061460902
+    }
+  }
+}

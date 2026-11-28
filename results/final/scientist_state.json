@@ -1,0 +1,467 @@
+{
+  "hydrides_real": {
+    "dataset": "hydrides_real",
+    "when": "2026-11-09T21:46:08.071787+00:00",
+    "n": 227,
+    "kind": "real_measurement",
+    "regime": "superconductivity",
+    "benchmark": "allen_dynes",
+    "methods_tried": {
+      "mc3_no_mu": {
+        "ok": true,
+        "params": [
+          8.02206974020981,
+          2.4198402161319756
+        ],
+        "rmse": 5.836017017390506,
+        "cv_mean": 6.321158118699669,
+        "cv_std": 1.7721734044733053,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 2
+      },
+      "mc3_with_mu": {
+        "ok": true,
+        "params": [
+          8.426632586566859,
+          2.626759104886953,
+          -0.6754380723673467
+        ],
+        "rmse": 5.8285504087335145,
+        "cv_mean": 6.592612114453385,
+        "cv_std": 2.2098815535527847,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 3
+      },
+      "mc4_free_b": {
+        "ok": true,
+        "params": [
+          11.396276113357223,
+          0.9152816006962283,
+          2.358381013476757
+        ],
+        "rmse": 5.227704344890096,
+        "cv_mean": 5.217987081426817,
+        "cv_std": 1.5061431026036445,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 3
+      },
+      "mc5_full": {
+        "ok": true,
+        "params": [
+          15.657779407538666,
+          0.906763650789263,
+          2.3383239767360737,
+          2.5196944960977987
+        ],
+        "rmse": 4.615156821474998,
+        "cv_mean": 5.192891615495084,
+        "cv_std": 0.9296122961456194,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 4
+      },
+      "power_3var": {
+        "ok": true,
+        "params": [
+          0.28623844608068305,
+          1.1429388215025127,
+          1.1459020486017708,
+          -0.2692104309422988
+        ],
+        "rmse": 7.09454433255587,
+        "cv_mean": 13.453063765414436,
+        "cv_std": 11.959482101670906,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 4
+      },
+      "mc6_extended": {
+        "ok": true,
+        "params": [
+          13.543644598010436,
+          0.9067626288163904,
+          2.338322592251645,
+          -0.14505375128628553,
+          2.519690958875839
+        ],
+        "rmse": 4.6151554300658875,
+        "cv_mean": 5.192917353712683,
+        "cv_std": 0.9295691742745897,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 5
+      },
+      "mc7_logwlog": {
+        "ok": true,
+        "params": [
+          6.892666146035752,
+          3.201064694837671,
+          2.1513588552959115,
+          2.396522166975647
+        ],
+        "rmse": 3.1639577529573133,
+        "cv_mean": 4.28242348521797,
+        "cv_std": 1.5242497184064965,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 4
+      },
+      "power_5var": {
+        "ok": false,
+        "error": "SKIPPED: needs 5 columns; dataset has 3"
+      },
+      "mc8_tanh_corr": {
+        "ok": true,
+        "params": [
+          7.094610283956208,
+          3.2548561804958966,
+          2.378937159648693,
+          2.3444096698070767,
+          -0.38792393293811656,
+          0.10000000000000023
+        ],
+        "rmse": 2.938307559432895,
+        "cv_mean": 3.4394814555241355,
+        "cv_std": 1.1566894535249537,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 6
+      }
+    },
+    "baseline": {
+      "ok": true,
+      "rmse": 59.377138196333235,
+      "n_used": 227,
+      "formula": "Tc = (wlog/1.2) exp[-1.04(1+lam)/(lam - mu*(1+0.62lam))]",
+      "ref": "PRB 12, 905 (1975)"
+    },
+    "winner": {
+      "method": "mc8_tanh_corr",
+      "params": [
+        7.094610283956208,
+        3.2548561804958966,
+        2.378937159648693,
+        2.3444096698070767,
+        -0.38792393293811656,
+        0.10000000000000023
+      ],
+      "rmse": 2.938307559432895,
+      "n_params": 6,
+      "residual_class": "outside_grammar_or_wrong_formula",
+      "residual_systematic": true
+    },
+    "cv": {
+      "ok": true,
+      "mean": 3.4394814555241355,
+      "std": 1.1566894535249537,
+      "n_folds": 5,
+      "fold_errors": []
+    },
+    "improvement_over_baseline": 20.207938411931682,
+    "verdict": "CANDIDATE",
+    "is_loggable_finding": false
+  },
+  "hydrides_unified": {
+    "dataset": "hydrides_unified",
+    "when": "2026-11-09T21:46:08.489018+00:00",
+    "n": 921,
+    "kind": "real_measurement",
+    "regime": "superconductivity",
+    "benchmark": "allen_dynes",
+    "methods_tried": {
+      "mc3_no_mu": {
+        "ok": true,
+        "params": [
+          0.42348349835501536,
+          1.7696569551117642
+        ],
+        "rmse": 3.5403707478755266,
+        "cv_mean": 3.5282246339162335,
+        "cv_std": 1.4140357774889547,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 2
+      },
+      "mc3_with_mu": {
+        "ok": true,
+        "params": [
+          0.49217184150130106,
+          2.266853816701649,
+          -1.2364097894547208
+        ],
+        "rmse": 3.382410782070792,
+        "cv_mean": 3.3742683964390983,
+        "cv_std": 1.3303360558481148,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 3
+      },
+      "mc4_free_b": {
+        "ok": true,
+        "params": [
+          0.3427798027217167,
+          1.0305921906891733,
+          1.747876468767534
+        ],
+        "rmse": 3.5770333187722487,
+        "cv_mean": 3.5690502970509335,
+        "cv_std": 1.6567219181439685,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 3
+      },
+      "mc5_full": {
+        "ok": true,
+        "params": [
+          1.8614140692624606,
+          1.0305928956340382,
+          1.7478776163178025,
+          14.10010304642999
+        ],
+        "rmse": 3.577020459730745,
+        "cv_mean": 3.569096715444337,
+        "cv_std": 1.6566666660031524,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 4
+      },
+      "power_3var": {
+        "ok": true,
+        "params": [
+          13.084417312494137,
+          1.266033144038027,
+          1.1459022453410033,
+          2.9949298673047613
+        ],
+        "rmse": 4.666470899972994,
+        "cv_mean": 4.88589485737518,
+        "cv_std": 0.7255443822398954,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 4
+      },
+      "mc6_extended": {
+        "ok": true,
+        "params": [
+          16.520846675122083,
+          1.0305925458725895,
+          1.7478732967099821,
+          2.5093791513498083,
+          11.382648363801108
+        ],
+        "rmse": 3.577026333183584,
+        "cv_mean": 3.5690595679304926,
+        "cv_std": 1.6567013413108607,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 5
+      },
+      "mc7_logwlog": {
+        "ok": true,
+        "params": [
+          0.10228459369707131,
+          4.999999999999999,
+          1.9636537548501423,
+          10.637652045519339
+        ],
+        "rmse": 3.5433699491866637,
+        "cv_mean": 3.558518701359341,
+        "cv_std": 0.749043326886215,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 4
+      },
+      "power_5var": {
+        "ok": false,
+        "error": "SKIPPED: needs 5 columns; dataset has 3"
+      },
+      "mc8_tanh_corr": {
+        "ok": true,
+        "params": [
+          0.0500263999620375,
+          5.682315193358046,
+          1.5019092542203223,
+          17.66194345224807,
+          0.20037512437201188,
+          1.0342815075961833
+        ],
+        "rmse": 2.9241384692124197,
+        "cv_mean": 2.978712454464867,
+        "cv_std": 1.1748272141943348,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 6
+      }
+    },
+    "baseline": {
+      "ok": true,
+      "rmse": 6.206477528251586,
+      "n_used": 921,
+      "formula": "Tc = (wlog/1.2) exp[-1.04(1+lam)/(lam - mu*(1+0.62lam))]",
+      "ref": "PRB 12, 905 (1975)"
+    },
+    "winner": {
+      "method": "mc8_tanh_corr",
+      "params": [
+        0.0500263999620375,
+        5.682315193358046,
+        1.5019092542203223,
+        17.66194345224807,
+        0.20037512437201188,
+        1.0342815075961833
+      ],
+      "rmse": 2.9241384692124197,
+      "n_params": 6,
+      "residual_class": "outside_grammar_or_wrong_formula",
+      "residual_systematic": true
+    },
+    "cv": {
+      "ok": true,
+      "mean": 2.978712454464867,
+      "std": 1.1748272141943348,
+      "n_folds": 5,
+      "fold_errors": []
+    },
+    "improvement_over_baseline": 2.122497820673733,
+    "verdict": "PROMISING",
+    "is_loggable_finding": false
+  },
+  "hydrides_wrona": {
+    "dataset": "hydrides_wrona",
+    "when": "2026-11-09T21:46:09.347470+00:00",
+    "n": 529,
+    "kind": "real_measurement",
+    "regime": "superconductivity",
+    "benchmark": "allen_dynes",
+    "methods_tried": {
+      "mc3_no_mu": {
+        "ok": false,
+        "error": "SKIPPED: needs features ('lambda', 'omega_log'); dataset has ['lambda', 'H_fraction', 'X_fraction']"
+      },
+      "mc3_with_mu": {
+        "ok": false,
+        "error": "SKIPPED: needs features ('lambda', 'omega_log', 'mu_star'); dataset has ['lambda', 'H_fraction', 'X_fraction']"
+      },
+      "mc4_free_b": {
+        "ok": false,
+        "error": "SKIPPED: needs features ('lambda', 'omega_log'); dataset has ['lambda', 'H_fraction', 'X_fraction']"
+      },
+      "mc5_full": {
+        "ok": false,
+        "error": "SKIPPED: needs features ('lambda', 'omega_log', 'mu_star'); dataset has ['lambda', 'H_fraction', 'X_fraction']"
+      },
+      "power_3var": {
+        "ok": true,
+        "params": [
+          57.505928998419435,
+          1.137373385005579,
+          0.7638785883368616,
+          -0.20906667325689657
+        ],
+        "rmse": 44.70537069252127,
+        "cv_mean": 45.84461027617834,
+        "cv_std": 7.350354142529131,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 4
+      },
+      "mc6_extended": {
+        "ok": false,
+        "error": "SKIPPED: needs features ('lambda', 'omega_log', 'mu_star'); dataset has ['lambda', 'H_fraction', 'X_fraction']"
+      },
+      "mc7_logwlog": {
+        "ok": false,
+        "error": "SKIPPED: needs features ('lambda', 'omega_log', 'mu_star'); dataset has ['lambda', 'H_fraction', 'X_fraction']"
+      },
+      "power_5var": {
+        "ok": false,
+        "error": "SKIPPED: needs 5 columns; dataset has 3"
+      },
+      "mc8_tanh_corr": {
+        "ok": false,
+        "error": "SKIPPED: needs features ('lambda', 'omega_log', 'mu_star'); dataset has ['lambda', 'H_fraction', 'X_fraction']"
+      }
+    },
+    "baseline": {
+      "ok": false,
+      "error": "baseline needs features ('lambda', 'omega_log', 'mu_star'); dataset has ['lambda', 'H_fraction', 'X_fraction']"
+    },
+    "winner": {
+      "method": "power_3var",
+      "params": [
+        57.505928998419435,
+        1.137373385005579,
+        0.7638785883368616,
+        -0.20906667325689657
+      ],
+      "rmse": 44.70537069252127,
+      "n_params": 4,
+      "residual_class": "outside_grammar_or_wrong_formula",
+      "residual_systematic": true
+    },
+    "cv": {
+      "ok": true,
+      "mean": 45.84461027617834,
+      "std": 7.350354142529131,
+      "n_folds": 5,
+      "fold_errors": []
+    },
+    "llm_proposal": {
+      "dataset": "hydrides_wrona",
+      "when": "2026-11-09T21:46:12.729733+00:00",
+      "proposal": {
+        "name": "mc9_lambda_omega_interaction",
+        "description": "Tc = A * omega_log^b * exp(-B/lambda) * exp(-D*mu*) * exp(-E*lambda*omega_log)",
+        "physical_justification": "Residuals show systematic over\u2011prediction when both lambda and omega_log are large and under\u2011prediction when lambda is small but omega_log is high; the extra exponential damping term in the product lambda*omega_log provides a smooth correction that reduces Tc in the high\u2011lambda/high\u2011omega regime and raises it in the opposite corner.",
+        "function_body": "def fn(X, A, b, B, D, E):\n    x0, x1, x2 = X[:,0], X[:,1], X[:,2]\n    lam = np.clip(x0, 1e-3, None)\n    omg = np.clip(x1, 1e-3, None)\n    mu = np.clip(x2, 1e-3, None)\n    prod = np.clip(lam * omg, 1e-3, None)\n    return A * np.power(omg, b) * np.exp(-B / lam) * np.exp(-D * mu) * np.exp(-E * prod)"
+      },
+      "test": {
+        "adopted": false,
+        "name": "mc9_lambda_omega_interaction",
+        "rmse": 36.037973176322964,
+        "cv_mean": 36.17629629778889,
+        "cv_std": 3.4335226029344486,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "params": [
+          914.8900522977949,
+          0.10000000009613692,
+          2.0039228757163614,
+          1.9623342280579261,
+          0.14438276525524146
+        ],
+        "description": "Tc = A * omega_log^b * exp(-B/lambda) * exp(-D*mu*) * exp(-E*lambda*omega_log)",
+        "physical_justification": "Residuals show systematic over\u2011prediction when both lambda and omega_log are large and under\u2011prediction when lambda is small but omega_log is high; the extra exponential damping term in the product lambda*omega_log provides a smooth correction that reduces Tc in the high\u2011lambda/high\u2011omega regime and raises it in the opposite corner.",
+        "best_non_llm_cv": 36.72839865887928,
+        "cv_improvement_pct": 1.5032029199479335,
+        "note": "rejected, removed from METHODS",
+        "physical_check": {
+          "status": "unchecked",
+          "reason": "no direction claim in justification"
+        }
+      }
+    },
+    "verdict": "MEASURED",
+    "is_loggable_finding": false
+  }
+}

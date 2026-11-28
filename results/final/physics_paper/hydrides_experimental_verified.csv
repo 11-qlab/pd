@@ -1,0 +1,16 @@
+formula,pressure_GPa,lambda,omega_log,Tc_K,source,doi,source_type
+H3S,157,1.84,1080,190,Semenok2025 TableS3,10.1038/nature14964,experiment
+LaH10,214,2.06,1340,245,Semenok2025 TableS1,10.1038/s41586-019-1201-8,experiment
+YH6,170,2.24,1330,224,Semenok2025 TableS3,10.1002/adma.202006832,experiment
+YH9,200,2.75,885,235,Semenok2025 TableS3,10.1038/s41467-021-25071-y,experiment
+YH4,155,1.10,1080,82,Semenok2025 TableS3,10.1002/adma.202006832,experiment
+ThH9,150,1.73,960,146,Semenok2025 TableS3,10.1016/j.mattod.2020.02.007,experiment
+ThH10,170,1.91,1210,161,Semenok2025 TableS3,10.1016/j.mattod.2020.02.007,experiment
+CeH9,110,1.46,650,100,Semenok2025 TableS3,10.1103/PhysRevLett.127.117001,experiment
+CeH10,100,2.00,1000,115,Semenok2025 TableS3,10.1103/PhysRevLett.127.117001,experiment
+SnH4,190,1.24,890,74,Semenok2025 TableS3,10.1002/advs.202303622,experiment
+CaH6,170,2.69,950,215,Semenok2025 TableS3,10.1073/pnas.1118168109,experiment
+LaY_H10,180,3.87,868,253,Semenok2025 TableS3,10.1016/j.mattod.2021.03.001,experiment
+LaCe_H9_10,123,2.27,915,190,Semenok2025 TableS3,10.1038/s41467-023-38521-6,experiment
+BaH12,150,1.02,677,53,Chen2021 BaH12,10.1038/s41467-020-20103-5,experiment_theory
+BaH12,140,1.02,677,20,Chen2021 BaH12 exp,10.1038/s41467-020-20103-5,experiment

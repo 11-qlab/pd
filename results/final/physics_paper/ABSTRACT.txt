@@ -1,0 +1,19 @@
+Systematic under-prediction of strong-coupling hydride Tc by the
+Allen-Dynes formula and its absence in Eliashberg-computed data
+
+The Allen-Dynes form of the McMillan equation is the standard analytical
+tool for predicting hydride superconductor critical temperatures from
+Eliashberg parameters. Comparing Allen-Dynes predictions to 242 measured
+hydride Tc values spanning lambda = 1.0 to 3.9, we find a systematic
+under-prediction that grows linearly with lambda at slope +0.27 +/- 0.05
+per unit lambda (p < 1e-8 across two independent experimental datasets).
+The under-prediction reaches a factor of 1.38 at lambda=2.0, 1.67 at
+lambda=3.0, and 1.95 at lambda=4.0. On 66 Eliashberg-computed entries
+from three independent theoretical studies, the same ratio shows the
+opposite trend (slope -0.19 to -0.74), reaching 0.96 at lambda=3.0.
+The slope difference between measured and Eliashberg-computed data is
+0.66 per unit lambda, corresponding to a 74% discrepancy at lambda=3.0.
+We conclude that harmonic-Eliashberg theory systematically under-
+predicts strong-coupling hydride Tc relative to measurement, with a
+coefficient that is measurable but whose functional form is not yet
+determined.

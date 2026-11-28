@@ -1,0 +1,100 @@
+{
+  "hydrides_all": {
+    "dataset": "hydrides_all",
+    "n": 2761,
+    "source": "eliashberg union of 5 files",
+    "columns": [
+      "lambda",
+      "omega_log",
+      "mu_star"
+    ],
+    "target": "T_Eliash",
+    "provenance": {
+      "dataset": "eliashberg_all",
+      "frames": [
+        "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_hydrides.csv",
+        "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_literature.csv",
+        "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_calculated.csv",
+        "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_artificial.csv",
+        "/root/projects/genesis/purediscover/data/quantum/eliashberg/data_AD29.csv"
+      ]
+    },
+    "origins": [
+      "data_hydrides.csv",
+      "data_literature.csv",
+      "data_calculated.csv",
+      "data_artificial.csv",
+      "data_AD29.csv"
+    ],
+    "benchmark": {
+      "benchmark": "allen_dynes",
+      "formula": "Tc = (wlog/1.2) exp[-1.04(1+lam)/(lam - mu*(1+0.62lam))]",
+      "reference": "PRB 12, 905 (1975)",
+      "n": 2761,
+      "benchmark_rmse": 181.6369271328316,
+      "benchmark_mape": 0.9315966672703329,
+      "sr_rmse": 22.13939513149966,
+      "sr_mape": 0.10960064690676471,
+      "sr_beats_benchmark": true,
+      "improvement_factor": 8.204240723559822
+    },
+    "sr_equation": "square((log(x0) - x2) - -0.98192286) * x1",
+    "sr_loss": 490.15274,
+    "sr_complexity": 9,
+    "residual": {
+      "rms": 22.13939513149966,
+      "sigma": 18.616215244993075,
+      "max_abs_snr": 7.5197258672510925,
+      "dw": 2.0473886259551572,
+      "flatness": 0.832086416021375,
+      "kurtosis": 10.888876410270715,
+      "kurt_threshold": 4.0,
+      "dw_threshold": 1.5,
+      "systematic": true,
+      "classification": "outside_grammar_or_wrong_formula",
+      "n_flagged": 29,
+      "interpretation": "[hydrides_all] SYSTEMATIC: |kurt|=10.89 > 4.00 (heavy tails)"
+    }
+  },
+  "ligo": {
+    "dataset": "ligo",
+    "error": "LOAD_FAILED: ValueError: no usable events in /root/projects/genesis/purediscover/data/quantum/ligo_events_data.json; tried final_mass, final_spin, mass_1, mass_2, chi_eff, significance_sigma"
+  },
+  "muon_g2": {
+    "dataset": "muon_g2",
+    "n": 4,
+    "source": "/root/projects/genesis/purediscover/data/quantum/muon_g2_fermilab_data.json",
+    "columns": [
+      "measurement_index"
+    ],
+    "target": "a_mu",
+    "provenance": {
+      "dataset": "muon_g2",
+      "path": "/root/projects/genesis/purediscover/data/quantum/muon_g2_fermilab_data.json",
+      "entries": [
+        "final_result_2025",
+        "run_1_2_3_result_2023",
+        "run_1_result_2021",
+        "world_average_pre_fermilab"
+      ]
+    },
+    "origins": null,
+    "sr_equation": "0.0011659208 - (square(x0) * (9.458745e-11 - (cube(square(x0)) * 1.1028147e-13)))",
+    "sr_loss": 0.0,
+    "sr_complexity": 12,
+    "residual": {
+      "rms": 8.475888823861323e-11,
+      "sigma": 3.344532507457338e-11,
+      "max_abs_snr": 3.454080092736796,
+      "dw": 0.16993571959272333,
+      "flatness": NaN,
+      "kurtosis": -2.4943265808933157,
+      "kurt_threshold": 12.24744871391589,
+      "dw_threshold": 0.8,
+      "systematic": true,
+      "classification": "outside_grammar_or_wrong_formula",
+      "n_flagged": 0,
+      "interpretation": "[muon_g2] SYSTEMATIC: DW=0.17 < 0.80 (autocorrelation)"
+    }
+  }
+}

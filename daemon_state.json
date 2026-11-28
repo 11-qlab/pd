@@ -1,0 +1,137 @@
+[
+  {
+    "law_name": "newton_2",
+    "iteration": 4,
+    "expression": "0",
+    "fit_error": 1.0,
+    "novelty_class": "NONE",
+    "audit_accept": false,
+    "timestamp": 1794205337.7783759
+  },
+  {
+    "law_name": "kinetic_energy",
+    "iteration": 4,
+    "expression": "0",
+    "fit_error": 1.0,
+    "novelty_class": "NONE",
+    "audit_accept": false,
+    "timestamp": 1794205354.0361454
+  },
+  {
+    "law_name": "gravitational_force",
+    "iteration": 4,
+    "expression": "0",
+    "fit_error": 1.0,
+    "novelty_class": "NONE",
+    "audit_accept": false,
+    "timestamp": 1794205371.321138
+  },
+  {
+    "law_name": "momentum",
+    "iteration": 4,
+    "expression": "0",
+    "fit_error": 1.0,
+    "novelty_class": "NONE",
+    "audit_accept": false,
+    "timestamp": 1794205388.7927203
+  },
+  {
+    "law_name": "angular_momentum",
+    "iteration": 4,
+    "expression": "0",
+    "fit_error": 1.0,
+    "novelty_class": "NONE",
+    "audit_accept": false,
+    "timestamp": 1794205405.5847228
+  },
+  {
+    "law_name": "centripetal_accel",
+    "iteration": 4,
+    "expression": "0",
+    "fit_error": 1.0,
+    "novelty_class": "NONE",
+    "audit_accept": false,
+    "timestamp": 1794205422.8459315
+  },
+  {
+    "law_name": "hooke_law",
+    "iteration": 4,
+    "expression": "0",
+    "fit_error": 1.0,
+    "novelty_class": "NONE",
+    "audit_accept": false,
+    "timestamp": 1794205439.5747895
+  },
+  {
+    "law_name": "pendulum_period",
+    "iteration": 4,
+    "expression": "0",
+    "fit_error": 1.0,
+    "novelty_class": "NONE",
+    "audit_accept": false,
+    "timestamp": 1794205455.9143934
+  },
+  {
+    "law_name": "torque",
+    "iteration": 4,
+    "expression": "0",
+    "fit_error": 1.0,
+    "novelty_class": "NONE",
+    "audit_accept": false,
+    "timestamp": 1794205472.3388596
+  },
+  {
+    "law_name": "mech_power",
+    "iteration": 4,
+    "expression": "0",
+    "fit_error": 1.0,
+    "novelty_class": "NONE",
+    "audit_accept": false,
+    "timestamp": 1794205488.8514276
+  },
+  {
+    "law_name": "work",
+    "iteration": 4,
+    "expression": "0",
+    "fit_error": 1.0,
+    "novelty_class": "NONE",
+    "audit_accept": false,
+    "timestamp": 1794205505.9840374
+  },
+  {
+    "law_name": "distance_kinematic",
+    "iteration": 4,
+    "expression": "0",
+    "fit_error": 1.0,
+    "novelty_class": "NONE",
+    "audit_accept": false,
+    "timestamp": 1794205522.4906626
+  },
+  {
+    "law_name": "coulomb",
+    "iteration": 4,
+    "expression": "0",
+    "fit_error": 1.0,
+    "novelty_class": "NONE",
+    "audit_accept": false,
+    "timestamp": 1794205539.3144069
+  },
+  {
+    "law_name": "ohm",
+    "iteration": 4,
+    "expression": "0",
+    "fit_error": 1.0,
+    "novelty_class": "NONE",
+    "audit_accept": false,
+    "timestamp": 1794205562.4643524
+  },
+  {
+    "law_name": "electric_power",
+    "iteration": 4,
+    "expression": "0",
+    "fit_error": 1.0,
+    "novelty_class": "NONE",
+    "audit_accept": false,
+    "timestamp": 1794205577.668853
+  }
+]

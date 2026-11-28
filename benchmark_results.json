@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-10-31T03:20:25",
+  "python": "3.13.15",
+  "noise_frac": 0.02,
+  "methods": [
+    "single_shot",
+    "random_growth",
+    "closed_loop_boed"
+  ],
+  "n_laws": 3,
+  "wall_time_s": 25.641786575317383,
+  "summary": {
+    "single_shot": {
+      "n_total": 3,
+      "n_converged": 2,
+      "convergence_rate": 0.6666666666666666,
+      "median_time_s": 7.578568696975708,
+      "median_iterations": 0.0,
+      "median_points": 15.0
+    },
+    "random_growth": {
+      "n_total": 3,
+      "n_converged": 2,
+      "convergence_rate": 0.6666666666666666,
+      "median_time_s": 2.737762451171875,
+      "median_iterations": 0.0,
+      "median_points": 5.0
+    },
+    "closed_loop_boed": {
+      "n_total": 3,
+      "n_converged": 2,
+      "convergence_rate": 0.6666666666666666,
+      "median_time_s": 1.0178074836730957,
+      "median_iterations": 0.0,
+      "median_points": 5.0
+    }
+  },
+  "results": [
+    {
+      "law_name": "kepler_third",
+      "method": "single_shot",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 15,
+      "time_s": 8.11689043045044,
+      "final_expr": "a**(3/2)",
+      "novelty_class": "NOVEL",
+      "error": null
+    },
+    {
+      "law_name": "kepler_third",
+      "method": "random_growth",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 3.1462690830230713,
+      "final_expr": "a**(3/2)",
+      "novelty_class": "NOVEL",
+      "error": null
+    },
+    {
+      "law_name": "kepler_third",
+      "method": "closed_loop_boed",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 1.0178074836730957,
+      "final_expr": "0.956578404397502*a**(3/2)",
+      "novelty_class": null,
+      "error": null
+    },
+    {
+      "law_name": "ohm",
+      "method": "single_shot",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 15,
+      "time_s": 7.578568696975708,
+      "final_expr": "I*R",
+      "novelty_class": "KNOWN",
+      "error": null
+    },
+    {
+      "law_name": "ohm",
+      "method": "random_growth",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 2.737762451171875,
+      "final_expr": "I*R",
+      "novelty_class": "KNOWN",
+      "error": null
+    },
+    {
+      "law_name": "ohm",
+      "method": "closed_loop_boed",
+      "converged": false,
+      "iterations": 0,
+      "points_used": 0,
+      "time_s": 0.0,
+      "final_expr": null,
+      "novelty_class": null,
+      "error": "BOED requires single-variable data"
+    },
+    {
+      "law_name": "arrhenius",
+      "method": "single_shot",
+      "converged": false,
+      "iterations": 0,
+      "points_used": 0,
+      "time_s": 9.72747802734375e-05,
+      "final_expr": null,
+      "novelty_class": null,
+      "error": "IndexError: list index out of range"
+    },
+    {
+      "law_name": "arrhenius",
+      "method": "random_growth",
+      "converged": false,
+      "iterations": 0,
+      "points_used": 0,
+      "time_s": 3.504753112792969e-05,
+      "final_expr": null,
+      "novelty_class": null,
+      "error": "IndexError: list index out of range"
+    },
+    {
+      "law_name": "arrhenius",
+      "method": "closed_loop_boed",
+      "converged": true,
+      "iterations": 0,
+      "points_used": 5,
+      "time_s": 3.0172016620635986,
+      "final_expr": "0",
+      "novelty_class": null,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "hydrides_experimental_verified": {
+    "dataset": "hydrides_experimental_verified",
+    "when": "2026-11-10T07:03:28.499084+00:00",
+    "n": 24,
+    "kind": "real_measurement",
+    "regime": "superconductivity",
+    "benchmark": "allen_dynes",
+    "methods_tried": {
+      "mc3_no_mu": {
+        "ok": true,
+        "params": [
+          0.44312913906486584,
+          1.8888489224638025
+        ],
+        "rmse": 30.59080090091397,
+        "cv_mean": 31.49633862031635,
+        "cv_std": 6.709146092398327,
+        "cv_ok": true,
+        "residual_class": "clean_fit",
+        "residual_systematic": false,
+        "n_params": 2
+      },
+      "mc3_with_mu": {
+        "ok": true,
+        "params": [
+          0.5844214769092131,
+          3.2335265881930018,
+          -4.9999999999995675
+        ],
+        "rmse": 27.88943936219705,
+        "cv_mean": 28.584988775451347,
+        "cv_std": 6.405097178028018,
+        "cv_ok": true,
+        "residual_class": "clean_fit",
+        "residual_systematic": false,
+        "n_params": 3
+      },
+      "mc4_free_b": {
+        "ok": true,
+        "params": [
+          9.267852939177446,
+          0.547266156535132,
+          1.6279752093085793
+        ],
+        "rmse": 26.493334149160454,
+        "cv_mean": 30.47598496434052,
+        "cv_std": 3.579678073664714,
+        "cv_ok": true,
+        "residual_class": "clean_fit",
+        "residual_systematic": false,
+        "n_params": 3
+      },
+      "mc5_full": {
+        "ok": true,
+        "params": [
+          20.62541176227465,
+          0.547266378351114,
+          1.6279747400896387,
+          6.6664497385017825
+        ],
+        "rmse": 26.49333233079481,
+        "cv_mean": 30.475980222069058,
+        "cv_std": 3.5796573437797274,
+        "cv_ok": true,
+        "residual_class": "clean_fit",
+        "residual_systematic": false,
+        "n_params": 4
+      },
+      "power_3var": {
+        "ok": true,
+        "params": [
+          5.318611193187635,
+          -2.9967988079046384,
+          -2.9991853942640803,
+          2.9986692682492255
+        ],
+        "rmse": 188.46020800158183,
+        "cv_mean": 186.06162639490282,
+        "cv_std": 21.636108321116332,
+        "cv_ok": true,
+        "residual_class": "outside_grammar_or_wrong_formula",
+        "residual_systematic": true,
+        "n_params": 4
+      },
+      "mc6_extended": {
+        "ok": true,
+        "params": [
+          43.42954202326029,
+          0.5472665922133115,
+          1.627974618342453,
+          0.8519538834896323,
+          5.771979618100369
+        ],
+        "rmse": 26.493334159779828,
+        "cv_mean": 30.475909071785615,
+        "cv_std": 3.57972325878697,
+        "cv_ok": true,
+        "residual_class": "clean_fit",
+        "residual_systematic": false,
+        "n_params": 5
+      },
+      "mc7_logwlog": {
+        "ok": true,
+        "params": [
+          0.28460222208415825,
+          3.804191289721257,
+          1.6242314244111085,
+          0.7406692418810892
+        ],
+        "rmse": 26.510893344899817,
+        "cv_mean": 30.4584410645523,
+        "cv_std": 3.7060838689841096,
+        "cv_ok": true,
+        "residual_class": "clean_fit",
+        "residual_systematic": false,
+        "n_params": 4
+      },
+      "power_5var": {
+        "ok": false,
+        "error": "SKIPPED: needs 5 columns; dataset has 3"
+      },
+      "mc8_tanh_corr": {
+        "ok": true,
+        "params": [
+          0.22429154658318878,
+          4.320575172163723,
+          0.5730022637808895,
+          11.827603112962747,
+          0.4229018064566429,
+          0.7966529687923439
+        ],
+        "rmse": 25.013856742107038,
+        "cv_mean": 31.757800606595026,
+        "cv_std": 3.216182473989381,
+        "cv_ok": true,
+        "residual_class": "clean_fit",
+        "residual_systematic": false,
+        "n_params": 6
+      }
+    },
+    "baseline": {
+      "ok": true,
+      "rmse": 48.99753622251332,
+      "n_used": 24,
+      "formula": "Tc = (wlog/1.2) exp[-1.04(1+lam)/(lam - mu*(1+0.62lam))]",
+      "ref": "PRB 12, 905 (1975)"
+    },
+    "winner": {
+      "method": "mc3_with_mu",
+      "params": [
+        0.5844214769092131,
+        3.2335265881930018,
+        -4.9999999999995675
+      ],
+      "rmse": 27.88943936219705,
+      "n_params": 3,
+      "residual_class": "clean_fit",
+      "residual_systematic": false
+    },
+    "cv": {
+      "ok": true,
+      "mean": 28.584988775451347,
+      "std": 6.405097178028018,
+      "n_folds": 5,
+      "fold_errors": []
+    },
+    "improvement_over_baseline": 1.7568490920949598,
+    "verdict": "NO_IMPROVEMENT",
+    "is_loggable_finding": false
+  }
+}
