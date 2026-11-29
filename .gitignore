@@ -39,3 +39,29 @@ outputs/
 work1.md
 pmlb_cache/
 pipeline
+
+# pd_rt_complete run output (regeneratable via CLI)
+pd_rt_complete/experiments/riemann/state.json
+pd_rt_complete/experiments/riemann/candidates.json
+pd_rt_complete/experiments/riemann/results.json
+pd_rt_complete/experiments/riemann/proof_manifest.json
+
+# scratch
+pd_rt_complete/next.delete.txt
+
+# Runtime/scratch
+.cache/
+scientist.pid
+scientist.out
+*.broken
+* (1)
+* (2)
+delete.txt
+delete2.txt
+purediscover/delete.txt
+purediscover/readme*.txt
+purediscover/work*.txt
+purediscover/thinking.txt
+
+# Source papers (binary, too large for git)
+purediscover/*.pdf
