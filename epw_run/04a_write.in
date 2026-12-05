@@ -1,0 +1,24 @@
+&INPUTEPW
+  prefix = 'nb'
+  outdir = './tmp/'
+  amass(1) = 92.90637
+  iverbosity = 2
+
+  ep_coupling = .true.
+  epbwrite = .true.
+  epwwrite = .true.
+  eliashberg = .false.
+
+  wannierize = .true.
+  nbndsub = 9
+  num_iter = 500
+  scdm_proj = .true.
+  auto_projections = .true.
+  dis_win_max = 35.0
+  dis_froz_max = 21.0
+
+  nk1 = 12, nk2 = 12, nk3 = 12
+  nq1 = 4, nq2 = 4, nq3 = 4
+  fsthick = 0.5
+  degaussw = 0.05
+/

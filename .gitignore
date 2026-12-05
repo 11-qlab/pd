@@ -65,3 +65,30 @@ purediscover/thinking.txt
 
 # Source papers (binary, too large for git)
 purediscover/*.pdf
+
+# EPW run artifacts (regenerable, huge, or machine-specific)
+epw_run/tmp/
+epw_run/_ph0/
+epw_run/*.epb*
+epw_run/*.epmatwp*
+epw_run/*.mmn
+epw_run/*.chk
+epw_run/*.ukk
+epw_run/*.bvec
+epw_run/*.nnkp
+epw_run/*.wout
+epw_run/*.win
+epw_run/*.dyn*
+epw_run/*.save/
+epw_run/*.wfc*
+epw_run/charge-density.dat
+epw_run/data-file-schema.xml
+epw_run/paw.txt
+epw_run/fort.*
+epw_run/04a_write.out
+epw_run/04b_eliash.out
+epw_run/04_epw.out
+epw_run/epw.bib
+epw_run/EPW.bib
+epw_run/pseudo/*
+!epw_run/pseudo/Nb.pbe-spn-kjpaw_psl.1.0.0.UPF

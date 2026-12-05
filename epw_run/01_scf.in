@@ -1,0 +1,28 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'nb'
+  outdir = './tmp'
+  pseudo_dir = './pseudo'
+  wf_collect = .true.
+/
+&SYSTEM
+  ibrav = 3
+  celldm(1) = 6.238
+  nat = 1
+  ntyp = 1
+  ecutwfc = 50.0
+  ecutrho = 400.0
+  occupations = 'smearing'
+  smearing = 'mv'
+  degauss = 0.03
+/
+&ELECTRONS
+  conv_thr = 1.0d-10
+  mixing_beta = 0.7
+/
+ATOMIC_SPECIES
+  Nb 92.90637 Nb.pbe-spn-kjpaw_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+  Nb 0.0 0.0 0.0
+K_POINTS automatic
+  8 8 8 0 0 0
