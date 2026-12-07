@@ -1,7 +1,7 @@
-# Numerology Audit v3 — Is 1/α unusually compressible?
+# Numerology Audit v3.1 — Is 1/α unusually compressible?
 
 **Negative-control benchmark for closed-form claims about physical constants**
-Target: 1/α = 137.035999177(21). Status: v3, reproducible.
+Target: 1/α = 137.035999177(21). Status: v3.1, reproducible.
 
 ## 0. Changes since v2 — including one correction
 
@@ -14,6 +14,8 @@ Target: 1/α = 137.035999177(21). Status: v3, reproducible.
 | Headline statistic | implicit | **P(E_random ≤ E_α) reported per grammar** |
 | Power of the test | untested | **v2.2: no grammar has both power and a passing α** |
 | Sensitivity of the test | never calibrated | **v3: positive control + a derived detectability bound (new result)** |
+| Second grammar control | single grammar only | **v3.1: positive control repeated on grammar C** |
+| Third constant | two constants | **v3.1: sin²θ_W added; bound is worse for coarse constants** |
 
 The Stage 5 correction is substantive: my v2 claimed the MSSM prediction was
 "verified". It is not a test at all — see §7.
@@ -255,7 +257,9 @@ p_min = N δ / S with δ = 2.1×10⁻⁸ and S = 100:
 **A 5σ claim requires N < 1.4×10³ — at most about three free decimal digits.**
 A formula with six free digits caps at 3.7σ; with nine, at 1.3σ. The
 6.78×10¹¹-expression grammar would require |err| < 4.3×10⁻¹⁷, i.e. *below double
-precision*: numerically unreachable.
+precision* (2.2×10⁻¹⁶ relative): the agreement demanded is numerically
+unreachable, not merely unachieved. That is the single most quotable consequence
+of the bound — no amount of care in constructing a formula can supply it.
 
 | Grammar | N | ε needed for 5σ | α's ε_min | Detected? |
 |---|---|---|---|---|
@@ -288,6 +292,41 @@ perturbation stays below its own resolution, and loses all power above it.
 **α sits at ε_min = 2.19×10⁻⁹ — 41.6× above the 5% threshold and about 2× the
 grammar's resolution.** That is chance level. α is not "grammar-like" in any
 sense beyond the one every number shares at this precision.
+
+
+## 8e. Positive control on a second grammar (v3.1)
+
+The v3 control ran on grammar A only. Grammar C (10 terms, ±4, 3.49×10⁹
+expressions): ρ̂ = 5.67×10⁶, resolution 1/ρ̂ = 1.76×10⁻⁷, 5% threshold
+ε_crit = 5.27×10⁻⁹. Planted expressions, 120 targets, same protocol:
+
+| Noise σ | Detected | Median ε_min |
+|---|---|---|
+| 0 | 100% | 0 |
+| 10⁻⁹ | 100% | 6.8×10⁻¹⁰ |
+| 10⁻⁸ | 41% | 6.6×10⁻⁹ |
+| 10⁻⁷ | 14% | 3.6×10⁻⁸ |
+| 3×10⁻⁷ | 9% | 3.7×10⁻⁸ |
+| 10⁻⁶ | 10% | 4.4×10⁻⁸ |
+| 10⁻⁵ | 11% | 5.6×10⁻⁸ |
+
+Same shape as grammar A: full sensitivity below the grammar's resolution, chance
+level above it. The control is a property of the framework, not of one grammar.
+
+## 8f. Third constant: sin²θ_W = 0.23122 ± 0.00004 (v3.1)
+
+Grammar A, null of 500 targets on [0, 1]:
+
+- best fit 0.231219999139718 — ε_min = 8.60×10⁻¹⁰
+- null median 7.38×10⁻¹⁰, local density ρ̂ = 9.99×10⁸
+- P(E_random ≤ E_target) = 55.8%
+- pass rate at its own precision (4×10⁻⁵) = 100%
+- p_min = ρ̂δ = 9.99×10⁸ × 4×10⁻⁵ = **4.0×10⁴** — no significance possible at all
+
+The bound scales linearly in δ, so a *coarse* constant is strictly harder to
+certify than a precise one: the null density is unchanged while the tolerance
+grows by 2,000×. Any 5-digit constant is trivially fittable and never
+certifiable by a large grammar. Same verdict as α and m_p/m_e.
 
 ## 9. Limitations
 
@@ -330,4 +369,5 @@ to change.
 - `power_analysis.py`, `power_sweep.json` — the v2.2 grammar sweep
 - `detectability_bound.py` — the v3 bound, exponential-null test, per-grammar cap
 - `positive_control.py` — the v3 planted-signal sensitivity curve
+- `upgrade_v31.py` — v3.1: control on grammar C, and sin²θ_W
 - `null_*.npz`, `null_summary.json` — raw null runs and analysis
