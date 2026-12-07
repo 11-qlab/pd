@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+# fresh runs and scratch output (regenerable; shipped nulls live in nulls/)
+fresh_*.npz
+big.npz
+smoke.npz
+null_A_4.npz

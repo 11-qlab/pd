@@ -1,0 +1,46 @@
+# numerology_audit_v3 - reproduction commands
+# python >= 3.9, numpy, mpmath. No GPU, no network.
+# Run everything from this directory (purediscover/numerology_audit_v3).
+
+## 0. dependencies
+pip install -r requirements.txt
+python -c "import numpy, mpmath; print(numpy.__version__, mpmath.__version__)"
+
+## 1. smoke test (~15 s) - confirms grammar, bases and search reproduce the report
+python numerology_audit.py bench
+# expected:
+#   space=678,223,072,849  per-target=~120 ms  -> 10,000 targets = ~1200 s
+#   alpha: err=2.188e-09  expr=+2*1 +2*pi +1*pi^2 +2*pi^3 +1*pi^4 -2*e -3*e^2
+#         -3*sqrt2 +0*sqrt3 +2*sqrt5 +3*phi +1*ln2 +3*ln10 -3*pi*e
+
+## 2. reproduce every published number from the shipped null runs (< 1 s each)
+python analyze_nulls.py         # 4-grammar table, percentiles, MDL
+python detectability_bound.py   # p_min ~= rho*delta bound, exponential-null test
+python audit_v21.py             # per-determination compatibility, complete MDL
+
+## 3. the two long ones (~2 min each)
+python positive_control.py      # planted-signal sensitivity curve
+python power_analysis.py        # 19-grammar sweep
+
+## 4. regenerate a null run from scratch
+python numerology_audit.py run A  500  42 fresh_A.npz    # ~60 s
+python numerology_audit.py run C 5000  43 fresh_C.npz    # ~20 s
+python numerology_audit.py run A 2500 101 null_A_4.npz   # ~280 s
+# a single `run A 10000 1 big.npz` is fine on a normal machine (~20 min);
+# it was batched here only because of a 300 s sandbox limit.
+
+## 5. second constant (reusability check, ~70 s)
+python demo_mu.py
+# expected: best fit 4.00e-09, 25.8% of random numbers fitted better than m_p/m_e
+
+## 6. parallel benchmark (2 cores: no gain - the workload is latency-bound)
+python parallel_run.py
+
+## notes
+# - data files live in nulls/ (renamed from data/ because the repo .gitignore
+#   ignores any directory named data/). data_path() resolves nulls/, data/, or flat.
+# - grammar A: 14 terms, coefficients in [-3,3], space 678,223,072,849
+# - tolerance 1.22e-07 = spread between the four alpha determinations
+# - GPU is not useful here: binary search is branch-divergent, the space is 5.4 TB
+#   if materialised, and by the detectability bound a larger grammar means a
+#   SMALLER achievable significance.
